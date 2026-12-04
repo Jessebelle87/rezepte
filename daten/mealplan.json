@@ -1,0 +1,1641 @@
+{
+ "monat": "Dezember",
+ "einkaufstag": "Montag",
+ "regeln": [
+  "Abendessen + Mittag (Rest vom Vorabend) fürs Geschäft, kein Frühstück",
+  "Marco 1 Portion, Jessica ⅓ → 2⅔ Portionen pro Kochgang",
+  "Mo/Mi/Do/Sa Buchrezept, Di/So Slowcooker-Beutel, Fr Freezer-Abend (ab Woche 2)",
+  "Mealprep Montagabend Woche 1 (Beutel 1–4) und Woche 3 (Beutel 5–8)"
+ ],
+ "wochen": {
+  "1": [
+   {
+    "tag": "Mo",
+    "gericht": "Schnelles Honig-Senf-Poulet mit Reis",
+    "beilage": "Reis (im Rezept), Gurkensalat",
+    "zeit": "30 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Di",
+    "gericht": "Poulet-Fajitas (Beutel 1)",
+    "beilage": "Maistortillas, Sauerrahm, Salat",
+    "zeit": "10 Min. + 6 Std.",
+    "art": "slowcooker"
+   },
+   {
+    "tag": "Mi",
+    "gericht": "Süsskartoffel-Hackfleisch-Auflauf mit Feta",
+    "beilage": "grüner Salat",
+    "zeit": "50 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Do",
+    "gericht": "Creamy Tuscan Salmon",
+    "beilage": "Reis oder Salzkartoffeln",
+    "zeit": "25 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Fr",
+    "gericht": "Käse-Knoblauch-Poulet-Brokkoli-Pasta (glutenfreie Penne)",
+    "beilage": "–",
+    "zeit": "30 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Sa",
+    "gericht": "Paella mit Poulet und Crevetten",
+    "beilage": "Zitrone, Salat",
+    "zeit": "1 Std.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "So",
+    "gericht": "Truten-Chili mit schwarzen Bohnen (Beutel 2)",
+    "beilage": "Reis, Reibkäse, Maischips",
+    "zeit": "10 Min. + 7 Std.",
+    "art": "slowcooker"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mo",
+    "gericht": "Rosmarin-Dijon-Poulet in Rahmsauce",
+    "beilage": "Reis, Rüebli",
+    "zeit": "25 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Di",
+    "gericht": "Poulet-Curry mit Erbsen (Beutel 3)",
+    "beilage": "Basmatireis",
+    "zeit": "10 Min. + 8 Std.",
+    "art": "slowcooker"
+   },
+   {
+    "tag": "Mi",
+    "gericht": "Rindsgeschnetzeltes nach Hausfrauenart",
+    "beilage": "glutenfreie Tagliatelle",
+    "zeit": "40 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Do",
+    "gericht": "Ofenlachs mit Spinat und Tomaten",
+    "beilage": "Reis oder Kartoffeln",
+    "zeit": "40 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Fr",
+    "gericht": "Freezer-Abend: Fajitas oder Chili aus Woche 1",
+    "beilage": "–",
+    "zeit": "10 Min.",
+    "art": "tiefkuehler"
+   },
+   {
+    "tag": "Sa",
+    "gericht": "Chicken Burrito Bowls",
+    "beilage": "(im Rezept)",
+    "zeit": "45 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "So",
+    "gericht": "Poulet-Teriyaki mit Gemüse (Beutel 4)",
+    "beilage": "Jasminreis",
+    "zeit": "10 Min. + 6 Std.",
+    "art": "slowcooker"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mo",
+    "gericht": "Cremiges Zitronen-Poulet",
+    "beilage": "Salzkartoffeln, Broccoli",
+    "zeit": "30 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Di",
+    "gericht": "Rindsschmorbraten mit Rüebli (Beutel 5)",
+    "beilage": "Kartoffelstock",
+    "zeit": "10 Min. + 10 Std.",
+    "art": "slowcooker"
+   },
+   {
+    "tag": "Mi",
+    "gericht": "Würziger Kartoffel-Wurst-Eintopf",
+    "beilage": "–",
+    "zeit": "55 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Do",
+    "gericht": "Blumenkohl-Kartoffel-Gratin",
+    "beilage": "Hinterschinken dazu (Protein)",
+    "zeit": "40 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Fr",
+    "gericht": "Freezer-Abend: Curry oder Teriyaki aus Woche 2",
+    "beilage": "Reis",
+    "zeit": "15 Min.",
+    "art": "tiefkuehler"
+   },
+   {
+    "tag": "Sa",
+    "gericht": "Gyros aus dem Ofen mit Metaxa",
+    "beilage": "Reis, Tzatziki, Salat",
+    "zeit": "45 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "So",
+    "gericht": "Honig-Knoblauch-Poulet (Beutel 6)",
+    "beilage": "Quinoa, Broccoli",
+    "zeit": "10 Min. + 5 Std.",
+    "art": "slowcooker"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mo",
+    "gericht": "Thai-Poulet mit Reis in cremiger Kokosbrühe",
+    "beilage": "(im Rezept)",
+    "zeit": "35 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Di",
+    "gericht": "Pulled Beef mit Cola (Beutel 7)",
+    "beilage": "Ofenkartoffeln, Coleslaw, gf Brötchen",
+    "zeit": "10 Min. + 10 Std.",
+    "art": "slowcooker"
+   },
+   {
+    "tag": "Mi",
+    "gericht": "Cremiges Bratwurst-Geschnetzeltes mit Pilzen",
+    "beilage": "Reis oder Kartoffelstock",
+    "zeit": "25 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Do",
+    "gericht": "Rigatoni al forno (glutenfreie Rigatoni, Rindshack)",
+    "beilage": "Salat",
+    "zeit": "45 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "Fr",
+    "gericht": "Freezer-Abend: Schmorbraten oder Honig-Poulet aus Woche 3",
+    "beilage": "–",
+    "zeit": "15 Min.",
+    "art": "tiefkuehler"
+   },
+   {
+    "tag": "Sa",
+    "gericht": "Glutenfreies Orange Chicken",
+    "beilage": "Jasminreis, Frühlingszwiebeln",
+    "zeit": "35 Min.",
+    "art": "rezeptbuch"
+   },
+   {
+    "tag": "So",
+    "gericht": "Gemüsesuppe mit Pouletbällchen (Beutel 8)",
+    "beilage": "glutenfreies Brot",
+    "zeit": "10 Min. + 8 Std.",
+    "art": "slowcooker"
+   }
+  ]
+ },
+ "wochen_notizen": {
+  "1": [
+   "Montag: Einkauf – inkl. Zutaten für die Beutel 1–4.",
+   "Montagabend: Mealprep – Beutel 1–4 füllen. Beutel 1 kommt gleich in den Kühlschrank (Dienstag), 2–4 in den Tiefkühler.",
+   "Samstagmorgen: Beutel 2 in den Kühlschrank.",
+   "Freitag wird noch gekocht – der Tiefkühler ist erst ab Woche 2 gefüllt."
+  ],
+  "2": [
+   "Montag: Einkauf; am Morgen Beutel 3 in den Kühlschrank.",
+   "Samstagmorgen: Beutel 4 in den Kühlschrank."
+  ],
+  "3": [
+   "Montag: Einkauf – inkl. Zutaten für die Beutel 5–8.",
+   "Montagabend: Mealprep – Beutel 5–8 füllen. Beutel 5 kommt gleich in den Kühlschrank (Dienstag), 6–8 in den Tiefkühler.",
+   "Samstagmorgen: Beutel 6 in den Kühlschrank."
+  ],
+  "4": [
+   "Montag: Einkauf; am Morgen Beutel 7 in den Kühlschrank.",
+   "Samstagmorgen: Beutel 8 in den Kühlschrank.",
+   "Übrige Portionen gehen in den Januar."
+  ]
+ },
+ "beutel": [
+  {
+   "nr": "1",
+   "titel": "Poulet-Fajitas",
+   "info": "6 Portionen · Low 6 Std.",
+   "zutaten": [
+    "900 g Pouletbrust, in Streifen",
+    "3 Peperoni, in Streifen",
+    "1 grosse Zwiebel, in Streifen",
+    "2 Knoblauchzehen, gehackt",
+    "20 g (1 EL) Honig",
+    "Saft von 1 Limette",
+    "1 EL Paprika edelsüss, 2 TL Kreuzkümmel, 1 TL Oregano, 1 TL Chilipulver, ¼ TL Chiliflocken"
+   ],
+   "hinweis": "Mit Maistortillas, Reis oder Quinoa, Sauerrahm, Salsa und Salat servieren."
+  },
+  {
+   "nr": "2",
+   "titel": "Truten-Chili mit schwarzen Bohnen",
+   "info": "6 Portionen · Low 6–8 Std.",
+   "zutaten": [
+    "450 g Truten- oder Rindshackfleisch, kurz angebraten",
+    "800 g passierte Tomaten",
+    "2 Dosen schwarze Bohnen (je 400 g), abgespült",
+    "1 Dose gehackte Tomaten (400 g)",
+    "250 g Mais, tiefgekühlt",
+    "2 Knoblauchzehen, gehackt",
+    "1 EL Paprika edelsüss, 2 TL Chilipulver, 2 TL Kreuzkümmel, 1½ TL Oregano, ¼ TL Chiliflocken"
+   ],
+   "hinweis": "Nach dem Garen das Fleisch zerteilen. Mit Reibkäse und Maischips oder Reis."
+  },
+  {
+   "nr": "3",
+   "titel": "Poulet-Curry mit Erbsen",
+   "info": "6 Portionen · Low 8 Std.",
+   "zutaten": [
+    "900 g Pouletbrust, mundgerecht",
+    "170 g Tomatenmark",
+    "400 ml Kokosmilch",
+    "1 Zwiebel, gehackt",
+    "280 g Erbsen, tiefgekühlt",
+    "400 g passierte Tomaten",
+    "2 Knoblauchzehen, gehackt",
+    "60 g (3 EL) Honig",
+    "2 EL Currypulver, 1 TL Salz, ½ TL Chiliflocken"
+   ],
+   "hinweis": "Mit Basmatireis oder Quinoa servieren."
+  },
+  {
+   "nr": "4",
+   "titel": "Poulet-Teriyaki mit Gemüse",
+   "info": "6 Portionen · Low 4–6 Std.",
+   "zutaten": [
+    "700 g Pouletbrust (zuletzt in den Beutel)",
+    "120 ml Tamari, glutenfrei",
+    "120 g Honig",
+    "60 ml Reisessig",
+    "1 kleine Zwiebel, gehackt",
+    "1 Knoblauchzehe, gehackt",
+    "2–3 cm Ingwer, fein gehackt",
+    "¼ TL Pfeffer",
+    "400 g Wok-Gemüse, tiefgekühlt"
+   ],
+   "hinweis": "Kochtag: 1 EL Maisstärke mit 2 EL Wasser 15 Min. vor Schluss einrühren. Mit Jasminreis."
+  },
+  {
+   "nr": "5",
+   "titel": "Rindsschmorbraten mit Rüebli",
+   "info": "6 Portionen · Low 8–10 Std.",
+   "zutaten": [
+    "1,3 kg Rindsschulter am Stück",
+    "1,3 kg Rüebli, in Stücken",
+    "60 ml Olivenöl",
+    "45 ml Rotweinessig",
+    "2 TL geräuchertes Paprika, 1 TL Chilipulver, 1 TL Kreuzkümmel, 1 TL Knoblauchpulver, 1 TL Zwiebelpulver, 1 TL brauner Zucker, 1½ TL Salz"
+   ],
+   "hinweis": "Fertig, wenn das Fleisch mit der Gabel zerfällt. Mit Kartoffelstock oder Reis."
+  },
+  {
+   "nr": "6",
+   "titel": "Honig-Knoblauch-Poulet",
+   "info": "6 Portionen · Low 4–6 Std.",
+   "zutaten": [
+    "900 g Pouletbrust",
+    "120 ml Tamari",
+    "130 g Honig",
+    "15 ml Olivenöl",
+    "1 TL Zwiebelpulver",
+    "2 Knoblauchzehen, gehackt",
+    "½ TL Salz, ½ TL Pfeffer"
+   ],
+   "hinweis": "Kochtag: 1 EL Maisstärke zum Binden, Sesam darüber. Mit Quinoa und Broccoli."
+  },
+  {
+   "nr": "7",
+   "titel": "Pulled Beef mit Cola",
+   "info": "6–8 Portionen · Low 9–10 Std.",
+   "zutaten": [
+    "1,2 kg Rindsschulter am Stück (oder Rindsbrust)",
+    "1 Zwiebel, in Streifen",
+    "25 g (2 EL) brauner Zucker",
+    "½ TL Salz, ¼ TL Pfeffer",
+    "2 TL geräuchertes Paprika, 1 TL Chilipulver, 2 EL Tomatenmark, 1 EL Apfelessig"
+   ],
+   "hinweis": "Kochtag: 700 ml Cola (nicht Zero) dazu. Fertig, wenn das Fleisch mit zwei Gabeln zerfällt. Zerzupfen, Saft absieben und zurückgeben."
+  },
+  {
+   "nr": "8",
+   "titel": "Gemüsesuppe mit Pouletbällchen",
+   "info": "6 Portionen · Low 8 Std.",
+   "zutaten": [
+    "Pouletbällchen roh: 450 g Pouletgehacktes, 1 Ei, 2 EL Maisstärke, Salz, Pfeffer, ½ TL Oregano – zu kleinen Bällchen formen",
+    "680 g Tomatensauce aus dem Glas (glutenfrei)",
+    "450 g Rüebli, gewürfelt",
+    "330 g grüne Bohnen, in Stücken",
+    "1 Zucchetti, gewürfelt",
+    "1 Zwiebel, gewürfelt"
+   ],
+   "hinweis": "Kochtag: 1 l Hühnerbouillon dazu. Mit glutenfreiem Brot."
+  }
+ ],
+ "einkaufslisten": {
+  "1": [
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust (Schweiz)",
+    "menge": "1,5 kg",
+    "laden": "Lidl",
+    "chf": 27.0,
+    "fuer": "Honig-Senf, Pasta, Paella"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Rindshackfleisch",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 8.5,
+    "fuer": "Süsskartoffel-Auflauf"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Lachsfilets, tiefgekühlt",
+    "menge": "600 g",
+    "laden": "Lidl",
+    "chf": 13.0,
+    "fuer": "Tuscan Salmon"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Crevetten, roh, geschält (TK)",
+    "menge": "300 g",
+    "laden": "Lidl",
+    "chf": 7.0,
+    "fuer": "Paella"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust für Beutel 1+3",
+    "menge": "1,8 kg",
+    "laden": "Lidl",
+    "chf": 32.0,
+    "fuer": "Mealprep"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust für Beutel 4",
+    "menge": "700 g",
+    "laden": "Lidl",
+    "chf": 12.5,
+    "fuer": "Mealprep"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Truten- oder Rindshackfleisch",
+    "menge": "450 g",
+    "laden": "Lidl",
+    "chf": 8.0,
+    "fuer": "Beutel 2"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zwiebeln",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "diverse"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Knoblauch",
+    "menge": "2 Knollen",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "diverse"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Süsskartoffeln",
+    "menge": "600 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Auflauf"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Cherrytomaten",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Salmon"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Babyspinat",
+    "menge": "100 g",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Salmon"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zitronen",
+    "menge": "3 Stk.",
+    "laden": "Lidl",
+    "chf": 1.8,
+    "fuer": "Salmon, Paella"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Limetten",
+    "menge": "2 Stk.",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Beutel 1"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Peperoni, gemischt",
+    "menge": "4 Stk.",
+    "laden": "Lidl",
+    "chf": 4.5,
+    "fuer": "Paella, Beutel 1"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Tomaten",
+    "menge": "300 g",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Paella"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Broccoli",
+    "menge": "300 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Pasta"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Ingwer",
+    "menge": "1 Stück",
+    "laden": "Lidl",
+    "chf": 1.0,
+    "fuer": "Beutel 4"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Gurke, Kopfsalat",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 2.8,
+    "fuer": "Beilagen"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Vollrahm",
+    "menge": "5 dl",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Salmon, Pasta"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Halbrahm / Kochrahm",
+    "menge": "2,5 dl",
+    "laden": "Lidl",
+    "chf": 1.6,
+    "fuer": "Honig-Senf"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Feta",
+    "menge": "150 g",
+    "laden": "Lidl",
+    "chf": 2.2,
+    "fuer": "Auflauf"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Reibkäse",
+    "menge": "200 g",
+    "laden": "Lidl",
+    "chf": 2.8,
+    "fuer": "Auflauf, Chili"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Parmesan am Stück",
+    "menge": "100 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Salmon, Pasta"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Mozzarella",
+    "menge": "125 g",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Pasta"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Butter",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Salmon"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Sauerrahm",
+    "menge": "180 g",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Fajitas"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Langkornreis",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 2.2,
+    "fuer": "Honig-Senf, Beilagen"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Paellareis",
+    "menge": "500 g",
+    "laden": "Migros",
+    "chf": 3.2,
+    "fuer": "Paella"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Basmatireis",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beilagen Woche 1–2"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreie Penne",
+    "menge": "500 g",
+    "laden": "Migros",
+    "chf": 3.5,
+    "fuer": "Pasta"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Gehackte Tomaten (Dose)",
+    "menge": "2 × 400 g",
+    "laden": "Lidl",
+    "chf": 1.6,
+    "fuer": "Auflauf, Beutel 2"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Passierte Tomaten",
+    "menge": "3 × 700 g",
+    "laden": "Lidl",
+    "chf": 4.5,
+    "fuer": "Beutel 2+3"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Tomatenmark",
+    "menge": "2 Tuben",
+    "laden": "Lidl",
+    "chf": 2.4,
+    "fuer": "Auflauf, Beutel 3"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Schwarze Bohnen (Dose)",
+    "menge": "2 × 400 g",
+    "laden": "Migros",
+    "chf": 2.8,
+    "fuer": "Beutel 2"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Kokosmilch",
+    "menge": "400 ml",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Beutel 3"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Honig",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 5.0,
+    "fuer": "Honig-Senf, Beutel (ganzer Monat)"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Senf mittelscharf + grobkörnig",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Honig-Senf"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Tamari, glutenfrei",
+    "menge": "250 ml",
+    "laden": "Migros",
+    "chf": 5.5,
+    "fuer": "Beutel 4 (reicht 2 Wochen)"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Reisessig",
+    "menge": "1 Fl.",
+    "laden": "Migros",
+    "chf": 3.0,
+    "fuer": "Beutel 4, Orange Chicken"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Bouillon glutenfrei (Huhn + Gemüse)",
+    "menge": "je 1",
+    "laden": "Migros",
+    "chf": 6.0,
+    "fuer": "ganzer Monat"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Maisstärke (Maizena)",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "ganzer Monat"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Maistortillas",
+    "menge": "1 Pack",
+    "laden": "Migros",
+    "chf": 3.5,
+    "fuer": "Fajitas"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Maischips",
+    "menge": "1 Pack",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Chili"
+   },
+   {
+    "abteilung": "Gewürze",
+    "artikel": "Kreuzkümmel, Chilipulver, Oregano, Paprika edelsüss, Safran",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 12.0,
+    "fuer": "einmalig, reicht Monate"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Mais",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Beutel 2"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Erbsen",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Beutel 3"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Wok-Gemüse",
+    "menge": "400 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beutel 4"
+   },
+   {
+    "abteilung": "Getränke/Kochen",
+    "artikel": "Weisswein zum Kochen",
+    "menge": "75 cl",
+    "laden": "Lidl",
+    "chf": 5.0,
+    "fuer": "Paella, Woche 2"
+   },
+   {
+    "abteilung": "Haushalt",
+    "artikel": "Gefrierbeutel 3 l",
+    "menge": "20 Stk.",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Mealprep"
+   }
+  ],
+  "2": [
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust (Schweiz)",
+    "menge": "1,1 kg",
+    "laden": "Lidl",
+    "chf": 20.0,
+    "fuer": "Rosmarin-Dijon, Burrito Bowls"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Rindsgeschnetzeltes (Huft statt Filet)",
+    "menge": "500 g",
+    "laden": "Migros",
+    "chf": 19.0,
+    "fuer": "Geschnetzeltes"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Lachsfilets, tiefgekühlt",
+    "menge": "600 g",
+    "laden": "Lidl",
+    "chf": 13.0,
+    "fuer": "Ofenlachs"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Champignons",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Geschnetzeltes"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Spinat frisch",
+    "menge": "200 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Ofenlachs"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Cherrytomaten",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Ofenlachs"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Peperoni, gemischt",
+    "menge": "3 Stk.",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Burrito Bowls"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Rote Zwiebeln",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Bowls, Bällchen"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zwiebeln",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "diverse"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Knoblauch",
+    "menge": "1 Knolle",
+    "laden": "Lidl",
+    "chf": 1.0,
+    "fuer": "diverse"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Limette, Zitrone",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Bowls, Bällchen"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Rüebli",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 1.0,
+    "fuer": "Beilage Rosmarin-Dijon"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Kopfsalat, Gurke",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 2.8,
+    "fuer": "Beilagen"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Vollrahm",
+    "menge": "5 dl",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Dijon, Ofenlachs"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Halbrahm",
+    "menge": "2,5 dl",
+    "laden": "Lidl",
+    "chf": 1.6,
+    "fuer": "Geschnetzeltes"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Cheddar gerieben",
+    "menge": "150 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Bowls"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreie Tagliatelle",
+    "menge": "250 g",
+    "laden": "Migros",
+    "chf": 4.0,
+    "fuer": "Geschnetzeltes"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Salsa (glutenfrei)",
+    "menge": "1 Glas",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Bowls"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Schwarze Bohnen, Mais (Dose)",
+    "menge": "je 1",
+    "laden": "Migros",
+    "chf": 2.6,
+    "fuer": "Bowls"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Passierte Tomaten",
+    "menge": "1 × 700 g",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Ofenlachs"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Dijon-Senf",
+    "menge": "1 Glas",
+    "laden": "Lidl",
+    "chf": 1.8,
+    "fuer": "Rosmarin-Dijon"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreies Mehl ohne Weizenstärke",
+    "menge": "1 kg",
+    "laden": "Migros",
+    "chf": 4.5,
+    "fuer": "Wenden, ganzer Monat"
+   },
+   {
+    "abteilung": "Gewürze",
+    "artikel": "Rosmarin frisch",
+    "menge": "1 Bund",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Rosmarin-Dijon"
+   },
+   {
+    "abteilung": "Haushalt",
+    "artikel": "Gefrierdosen (falls nötig)",
+    "menge": "4 Stk.",
+    "laden": "Lidl",
+    "chf": 5.0,
+    "fuer": "Reste einfrieren"
+   }
+  ],
+  "3": [
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust (Schweiz)",
+    "menge": "1,1 kg",
+    "laden": "Lidl",
+    "chf": 20.0,
+    "fuer": "Zitronen-Poulet, Gyros"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Krakauer oder Schüblig (glutenfrei prüfen)",
+    "menge": "5 Stk.",
+    "laden": "Migros",
+    "chf": 9.0,
+    "fuer": "Eintopf"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Hinterschinken",
+    "menge": "150 g",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "zum Gratin"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Kartoffeln festkochend",
+    "menge": "2,5 kg",
+    "laden": "Lidl",
+    "chf": 4.0,
+    "fuer": "Zitronen-Poulet, Eintopf, Gratin, Kartoffelstock"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Blumenkohl",
+    "menge": "1 Stk.",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Gratin"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Broccoli",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beilagen, Beutel 6"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Lauch, Peperoni rot",
+    "menge": "1 + 2",
+    "laden": "Lidl",
+    "chf": 4.0,
+    "fuer": "Eintopf, Gyros"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Champignons",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Gyros"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zitrone (Bio), Zwiebeln, Knoblauch",
+    "menge": "–",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "diverse"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Kopfsalat, Gurke, Tomaten",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 4.0,
+    "fuer": "Beilagen"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Vollrahm",
+    "menge": "5 dl",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Zitronen-Poulet, Gratin"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Halbrahm",
+    "menge": "5 dl",
+    "laden": "Lidl",
+    "chf": 3.2,
+    "fuer": "Eintopf, Gyros"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Crème fraîche",
+    "menge": "2 × 200 g",
+    "laden": "Lidl",
+    "chf": 4.0,
+    "fuer": "Gratin, Gyros"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Reibkäse",
+    "menge": "400 g",
+    "laden": "Lidl",
+    "chf": 5.5,
+    "fuer": "Gratin, Gyros"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Schmelzkäse",
+    "menge": "200 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Eintopf"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Parmesan",
+    "menge": "100 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Zitronen-Poulet"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Tzatziki",
+    "menge": "200 g",
+    "laden": "Lidl",
+    "chf": 2.2,
+    "fuer": "Gyros"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Milch (für Kartoffelstock)",
+    "menge": "1 l",
+    "laden": "Lidl",
+    "chf": 1.4,
+    "fuer": "Beutel 5"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Dicke Bohnen (Dose)",
+    "menge": "1 Dose",
+    "laden": "Migros",
+    "chf": 1.8,
+    "fuer": "Eintopf"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Weisser Balsamico",
+    "menge": "1 Fl.",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Gratin"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Tomatenmark",
+    "menge": "1 Tube",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Gyros"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Sesam",
+    "menge": "100 g",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Beutel 6"
+   },
+   {
+    "abteilung": "Getränke/Kochen",
+    "artikel": "Metaxa (Mini) – optional",
+    "menge": "5 cl",
+    "laden": "Migros",
+    "chf": 4.0,
+    "fuer": "Gyros"
+   },
+   {
+    "abteilung": "Gewürze",
+    "artikel": "Gyros-Gewürz selbst mischen (siehe Buch)",
+    "menge": "–",
+    "laden": "–",
+    "chf": 0.0,
+    "fuer": "Gyros"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Petersilie",
+    "menge": "1 Pack",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Gratin, Eintopf"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Rindsschulter am Stück",
+    "menge": "1,3 kg",
+    "laden": "Migros",
+    "chf": 36.0,
+    "fuer": "Beutel 5"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust",
+    "menge": "900 g",
+    "laden": "Lidl",
+    "chf": 16.0,
+    "fuer": "Beutel 6"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Rindsschulter am Stück (Pulled Beef)",
+    "menge": "1,2 kg",
+    "laden": "Migros",
+    "chf": 33.0,
+    "fuer": "Beutel 7"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletgehacktes",
+    "menge": "450 g",
+    "laden": "Migros",
+    "chf": 8.0,
+    "fuer": "rohe Pouletbällchen für Beutel 8"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zucchetti",
+    "menge": "1 Stk.",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Beutel 8"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Quinoa",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Beutel 6 (Woche 3)"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Tomatensauce im Glas (glutenfrei)",
+    "menge": "680 g",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beutel 8"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Brauner Zucker",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 1.8,
+    "fuer": "Beutel 5+7, Orange Chicken"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Rotweinessig, Apfelessig",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beutel 5+7"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Cola (nicht Zero)",
+    "menge": "1,5 l",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Beutel 7 (Kochtag)"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Grüne Bohnen",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Beutel 8"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Rüebli",
+    "menge": "1,75 kg",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Beutel 5+8"
+   },
+   {
+    "abteilung": "Gewürze",
+    "artikel": "Geräuchertes Paprika, Knoblauch- und Zwiebelpulver",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 6.0,
+    "fuer": "Beutel 5–7"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zwiebeln",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Beutel 7+8"
+   }
+  ],
+  "4": [
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletschenkel ohne Knochen",
+    "menge": "600 g",
+    "laden": "Migros",
+    "chf": 11.0,
+    "fuer": "Thai-Poulet"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Pouletbrust",
+    "menge": "900 g",
+    "laden": "Lidl",
+    "chf": 16.0,
+    "fuer": "Orange Chicken"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Kalbsbratwürste (glutenfrei prüfen)",
+    "menge": "6 Stk.",
+    "laden": "Lidl",
+    "chf": 9.0,
+    "fuer": "Bratwurst-Geschnetzeltes"
+   },
+   {
+    "abteilung": "Fleisch & Fisch",
+    "artikel": "Rindshackfleisch",
+    "menge": "500 g",
+    "laden": "Lidl",
+    "chf": 8.5,
+    "fuer": "Rigatoni"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Baby-Pak-Choi",
+    "menge": "4 Stk.",
+    "laden": "Migros",
+    "chf": 4.0,
+    "fuer": "Thai-Poulet"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Koriander, Ingwer, Limette",
+    "menge": "je 1",
+    "laden": "Migros",
+    "chf": 4.0,
+    "fuer": "Thai-Poulet"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Champignons",
+    "menge": "400 g",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Bratwurst"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Zwiebeln",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Bratwurst, Rigatoni"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Orange (Bio), Frühlingszwiebeln",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Orange Chicken"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Kartoffeln (Ofenkartoffeln)",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Pulled Beef"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Weisskabis + Rüebli für Coleslaw",
+    "menge": "½ Kopf",
+    "laden": "Lidl",
+    "chf": 2.5,
+    "fuer": "Pulled Beef"
+   },
+   {
+    "abteilung": "Gemüse & Obst",
+    "artikel": "Kopfsalat, Gurke",
+    "menge": "je 1",
+    "laden": "Lidl",
+    "chf": 2.8,
+    "fuer": "Beilagen"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Halbrahm",
+    "menge": "2,5 dl",
+    "laden": "Lidl",
+    "chf": 1.6,
+    "fuer": "Bratwurst"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Kochrahm",
+    "menge": "2 dl",
+    "laden": "Lidl",
+    "chf": 1.4,
+    "fuer": "Rigatoni"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Mozzarella, Pecorino",
+    "menge": "125 g + 100 g",
+    "laden": "Lidl",
+    "chf": 4.2,
+    "fuer": "Rigatoni"
+   },
+   {
+    "abteilung": "Kühlregal",
+    "artikel": "Mayonnaise (für Coleslaw)",
+    "menge": "1 Tube",
+    "laden": "Lidl",
+    "chf": 1.8,
+    "fuer": "Pulled Beef"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Jasminreis",
+    "menge": "1 kg",
+    "laden": "Lidl",
+    "chf": 3.5,
+    "fuer": "Thai-Poulet, Orange Chicken"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreie Rigatoni",
+    "menge": "500 g",
+    "laden": "Migros",
+    "chf": 3.5,
+    "fuer": "Rigatoni"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Rote Currypaste (glutenfrei prüfen)",
+    "menge": "1 Glas",
+    "laden": "Migros",
+    "chf": 3.5,
+    "fuer": "Thai-Poulet"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Kokosmilch",
+    "menge": "2 × 400 ml",
+    "laden": "Lidl",
+    "chf": 3.0,
+    "fuer": "Thai-Poulet"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Passierte Tomaten",
+    "menge": "700 g",
+    "laden": "Lidl",
+    "chf": 1.5,
+    "fuer": "Rigatoni"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Tamari, glutenfrei (nachkaufen)",
+    "menge": "250 ml",
+    "laden": "Migros",
+    "chf": 5.5,
+    "fuer": "Thai, Orange Chicken"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreie Brötchen",
+    "menge": "4 Stk.",
+    "laden": "Migros",
+    "chf": 5.0,
+    "fuer": "Pulled Beef"
+   },
+   {
+    "abteilung": "Vorrat",
+    "artikel": "Glutenfreies Brot (zur Suppe)",
+    "menge": "1",
+    "laden": "Migros",
+    "chf": 4.5,
+    "fuer": "Beutel 8"
+   },
+   {
+    "abteilung": "Getränke/Kochen",
+    "artikel": "Orangensaft",
+    "menge": "1 l",
+    "laden": "Lidl",
+    "chf": 2.0,
+    "fuer": "Orange Chicken"
+   },
+   {
+    "abteilung": "Tiefkühl",
+    "artikel": "Erbsen",
+    "menge": "250 g",
+    "laden": "Lidl",
+    "chf": 1.2,
+    "fuer": "Rigatoni"
+   }
+  ]
+ },
+ "grundeinkauf": [
+  {
+   "abteilung": "Basis",
+   "artikel": "Skyr nature",
+   "menge": "2 × 450 g",
+   "laden": "Lidl",
+   "chf": 5.0,
+   "fuer": "Protein-Snack Jessica"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Hüttenkäse",
+   "menge": "2 × 200 g",
+   "laden": "Lidl",
+   "chf": 3.4,
+   "fuer": "Protein-Snack"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Eier",
+   "menge": "10 Stk.",
+   "laden": "Lidl",
+   "chf": 4.5,
+   "fuer": "Snack, Frühstück"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Milch",
+   "menge": "2 l",
+   "laden": "Lidl",
+   "chf": 2.8,
+   "fuer": "Kaffee, Frühstück"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Glutenfreies Brot (Schär o. ä.)",
+   "menge": "2 Pack",
+   "laden": "Migros",
+   "chf": 9.0,
+   "fuer": "Frühstück, Znüni"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Aufschnitt, Käse fürs Brot",
+   "menge": "–",
+   "laden": "Lidl",
+   "chf": 8.0,
+   "fuer": "Frühstück"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Obst (Äpfel, Bananen, Mandarinen)",
+   "menge": "ca. 2 kg",
+   "laden": "Lidl",
+   "chf": 7.0,
+   "fuer": "Znüni"
+  },
+  {
+   "abteilung": "Basis",
+   "artikel": "Müesli/Haferflocken glutenfrei, Joghurt",
+   "menge": "–",
+   "laden": "Migros",
+   "chf": 6.0,
+   "fuer": "Frühstück"
+  }
+ ],
+ "budget": {
+  "monatsbudget_chf": 1000,
+  "posten": [
+   {
+    "posten": "Lebensmittel Wochen 1–4 (Rezepte + Mealprep)",
+    "dezember": 664,
+    "ab_januar": 535
+   },
+   {
+    "posten": "Grundeinkauf (4 × 46) + Rest 29.–31. Dezember",
+    "dezember": 203,
+    "ab_januar": 200
+   },
+   {
+    "posten": "Kaffee",
+    "dezember": 12,
+    "ab_januar": 12
+   },
+   {
+    "posten": "Getränke (Mineral, Saft, Wein/Bier)",
+    "dezember": 65,
+    "ab_januar": 65
+   },
+   {
+    "posten": "Drogerie & Haushalt",
+    "dezember": 100,
+    "ab_januar": 100
+   },
+   {
+    "posten": "Hundefutter Elvis (CHF 80 / 4 Monate)",
+    "dezember": 20,
+    "ab_januar": 20
+   }
+  ],
+  "total_dezember": 1064,
+  "total_ab_januar": 932
+ },
+ "drogerie": [
+  {
+   "artikel": "WC-Papier",
+   "menge": "24 Rollen",
+   "chf": 10
+  },
+  {
+   "artikel": "Haushaltpapier",
+   "menge": "4 Rollen",
+   "chf": 4
+  },
+  {
+   "artikel": "Zahnpasta",
+   "menge": "2 Tuben",
+   "chf": 5
+  },
+  {
+   "artikel": "Duschgel",
+   "menge": "2",
+   "chf": 5
+  },
+  {
+   "artikel": "Shampoo, Spülung",
+   "menge": "je 1",
+   "chf": 6
+  },
+  {
+   "artikel": "Deo",
+   "menge": "2",
+   "chf": 6
+  },
+  {
+   "artikel": "Waschmittel (Monatsanteil)",
+   "menge": "–",
+   "chf": 8
+  },
+  {
+   "artikel": "Geschirrspüler-Tabs, Abwaschmittel",
+   "menge": "–",
+   "chf": 9
+  },
+  {
+   "artikel": "Putzmittel, Schwämme",
+   "menge": "–",
+   "chf": 6
+  },
+  {
+   "artikel": "Kehrichtsäcke mit Gebühr",
+   "menge": "1 Rolle",
+   "chf": 20
+  },
+  {
+   "artikel": "Hygieneartikel, Diverses",
+   "menge": "–",
+   "chf": 21
+  }
+ ]
+}

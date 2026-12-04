@@ -1,0 +1,7 @@
+# Nur die App wird veröffentlicht. Private Arbeitsunterlagen bleiben lokal.
+CLAUDE.md
+ERSTER_PROMPT.md
+docs/
+design-vorlagen/
+.claude/
+.DS_Store

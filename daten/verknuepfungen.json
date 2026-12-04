@@ -1,0 +1,22 @@
+{
+  "_hinweis": "Mealplan-Gericht (genau wie in mealplan.json) → Rezept-ID in rezepte.json",
+  "rezeptbuch": {
+    "Schnelles Honig-Senf-Poulet mit Reis": "R339",
+    "Süsskartoffel-Hackfleisch-Auflauf mit Feta": "R027",
+    "Creamy Tuscan Salmon": "R507",
+    "Käse-Knoblauch-Poulet-Brokkoli-Pasta (glutenfreie Penne)": "R190",
+    "Paella mit Poulet und Crevetten": "R172",
+    "Rosmarin-Dijon-Poulet in Rahmsauce": "R230",
+    "Rindsgeschnetzeltes nach Hausfrauenart": "R197",
+    "Ofenlachs mit Spinat und Tomaten": "R034",
+    "Chicken Burrito Bowls": "R529",
+    "Cremiges Zitronen-Poulet": "R532",
+    "Würziger Kartoffel-Wurst-Eintopf": "R191",
+    "Blumenkohl-Kartoffel-Gratin": "R551",
+    "Gyros aus dem Ofen mit Metaxa": "R235",
+    "Thai-Poulet mit Reis in cremiger Kokosbrühe": "R476",
+    "Cremiges Bratwurst-Geschnetzeltes mit Pilzen": "R189",
+    "Rigatoni al forno (glutenfreie Rigatoni, Rindshack)": "R601",
+    "Glutenfreies Orange Chicken": "R275"
+  }
+}
